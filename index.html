@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="flipTURN 포트폴리오 - 따뜻함과 감각을 바탕으로 웹 제작의 잠재 역량을 보여주는 포트폴리오">
+    <meta name="keywords" content="포트폴리오, 웹디자인, 웹개발, flipTURN">
+    <meta name="author" content="flipTURN">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="flipTURN Portfolio">
+    <meta property="og:description" content="따뜻함과 감각을 바탕으로 웹 제작의 잠재 역량을 보여주는 포트폴리오">
+    <meta property="og:type" content="website">
+    
+    <title>flipTURN Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Noto+Sans+KR:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Pretendard -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-flip">flip</span><span class="logo-turn">TURN</span>
+            </div>
+            <button class="nav-toggle" aria-label="메뉴 토글">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#intro">Intro</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#philosophy">flipTURN</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section 1: Intro / 자기소개 -->
+    <section id="intro" class="section intro-section">
+        <div class="container">
+            <div class="intro-content">
+                <div class="intro-image">
+                    <div class="illustration-placeholder">
+                        <div class="illustration-circle coral"></div>
+                    </div>
+                </div>
+                <div class="intro-text">
+                    <h2 class="intro-title">
+                        당신의 소원을 들어주세요! ✨
+                    </h2>
+                    <p class="intro-description">
+                        <span class="flip-text">유연한 전환</span>에서 <span class="turn-text">단단한 결과</span>로<br>
+                        따뜻하고 긍정적인 웹 경험을 만들어가는 <strong>flipTURN</strong>입니다.<br>
+                        사용자에게 편안함과 즐거움을 전달하는 웹사이트를 제작합니다.
+                    </p>
+                    <div class="intro-buttons">
+                        <a href="#projects" class="btn btn-primary">작업물 보기 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="clouds-divider"></div>
+    </section>
+
+    <!-- Section 2: Projects / 작업물 -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">제가 만든 작업물들을 소개합니다</p>
+            
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="assets/projects/project1.jpg" alt="프로젝트 1" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">HeartNote (마음일기장)</h3>
+                        <p class="project-description">부모와 자녀가 함께 사용하는 일기 웹 애플리케이션. Flutter와 Firebase로 제작했습니다.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Dart</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="assets/projects/project2.jpg" alt="프로젝트 2" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">포트폴리오 웹사이트</h3>
+                        <p class="project-description">순수 HTML, CSS, JavaScript로 제작한 개인 포트폴리오 웹사이트입니다.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="assets/projects/project3.jpg" alt="프로젝트 3" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">교육 자료 디자인</h3>
+                        <p class="project-description">학습자 친화적인 디자인의 교육 콘텐츠 제작물입니다.</p>
+                        <div class="project-tags">
+                            <span class="tag">Design</span>
+                            <span class="tag">Education</span>
+                        </div>
+                        <a href="#" class="project-link">자세히 보기 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Skills / Tools -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills & Tools</h2>
+            <p class="section-subtitle">제가 다룰 수 있는 기술들입니다</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML</h3>
+                    <p>시맨틱 마크업과 접근성을 고려한 구조화된 HTML 작성</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS</h3>
+                    <p>반응형 디자인과 모던 레이아웃 기술을 활용한 스타일링</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>인터랙티브한 사용자 경험을 위한 동적 기능 구현</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3>Firebase</h3>
+                    <p>실시간 데이터베이스와 호스팅을 활용한 웹 서비스 구축</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>다양한 디바이스에 최적화된 반응형 웹 디자인</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>사용자 중심의 직관적이고 아름다운 인터페이스 디자인</p>
+                </div>
+            </div>
+
+            <div class="skills-note">
+                <p><strong>제작 방식:</strong> 순수 코드 기반 정적 웹사이트 제작</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Experience / Resume -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">저의 경력과 경험을 소개합니다</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024 - 현재</span>
+                        <h3>웹 개발 프로젝트</h3>
+                        <p>HTML, CSS, JavaScript를 활용한 웹사이트 제작 및 Firebase를 이용한 백엔드 구축</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2023 - 2024</span>
+                        <h3>Flutter 앱 개발</h3>
+                        <p>Flutter를 이용한 크로스플랫폼 모바일/웹 애플리케이션 개발</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022 - 2023</span>
+                        <h3>디자인 & 콘텐츠 제작</h3>
+                        <p>교육 자료 및 웹 콘텐츠 디자인 작업</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-download">
+                <a href="assets/resume.pdf" class="btn btn-primary" download>
+                    <i class="fas fa-download"></i> 이력서 다운로드 (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: flipTURN (비전·철학) -->
+    <section id="philosophy" class="section philosophy-section">
+        <div class="container">
+            <div class="philosophy-content">
+                <h2 class="philosophy-title">
+                    <span class="flip-text">flip</span><span class="turn-text">TURN</span>
+                </h2>
+                <p class="philosophy-subtitle">"유연한 전환(Flip)에서 단단한 결과(TURN)로"</p>
+                
+                <div class="philosophy-grid">
+                    <div class="philosophy-card mint-card">
+                        <div class="philosophy-icon">🌱</div>
+                        <h3>flip</h3>
+                        <p>유연한 사고와 빠른 적응력으로 새로운 상황에 맞춰 전환합니다. 얇고 부드러운 접근 방식으로 문제를 해결합니다.</p>
+                    </div>
+
+                    <div class="philosophy-card coral-card">
+                        <div class="philosophy-icon">💪</div>
+                        <h3>TURN</h3>
+                        <p>단단하고 확실한 결과물을 만들어냅니다. 명확한 목표를 향해 완성도 높은 작업을 진행합니다.</p>
+                    </div>
+                </div>
+
+                <div class="philosophy-text">
+                    <p>
+                        <strong>flipTURN</strong>은 유연함과 단단함의 조화를 추구합니다.<br>
+                        변화에 빠르게 적응하면서도, 최종 결과물은 완성도 높게 만들어내는 것이 저의 작업 철학입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Blog / Gallery -->
+    <section id="blog" class="section blog-section">
+        <div class="container">
+            <h2 class="section-title">Blog & Gallery</h2>
+            <p class="section-subtitle">생각과 작업을 공유하는 공간입니다</p>
+            
+            <div class="blog-grid" id="blogPosts">
+                <!-- 블로그 포스트들이 동적으로 로드됩니다 -->
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/blog/post1.jpg" alt="블로그 포스트 1" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">2025. 10. 20</span>
+                        <h3 class="blog-title">포트폴리오 웹사이트 제작기</h3>
+                        <p class="blog-excerpt">순수 HTML, CSS, JavaScript로 포트폴리오를 만들면서 배운 점들을 공유합니다.</p>
+                        <a href="#" class="blog-link">읽어보기 →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/blog/post2.jpg" alt="블로그 포스트 2" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">2025. 10. 15</span>
+                        <h3 class="blog-title">Firebase로 간단한 댓글 시스템 만들기</h3>
+                        <p class="blog-excerpt">Firebase Firestore를 활용해 실시간 댓글 기능을 구현하는 방법을 알아봅니다.</p>
+                        <a href="#" class="blog-link">읽어보기 →</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/blog/post3.jpg" alt="블로그 포스트 3" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">2025. 10. 10</span>
+                        <h3 class="blog-title">반응형 디자인의 중요성</h3>
+                        <p class="blog-excerpt">모든 디바이스에서 최적의 경험을 제공하는 반응형 웹 디자인에 대해 이야기합니다.</p>
+                        <a href="#" class="blog-link">읽어보기 →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-more">
+                <a href="#" class="btn btn-secondary">더 많은 글 보기</a>
+            </div>
+
+            <!-- 댓글 섹션 -->
+            <div class="comments-section">
+                <h3 class="comments-title">방문자 댓글</h3>
+                
+                <div class="comment-form">
+                    <input type="text" id="commentName" placeholder="이름" required>
+                    <textarea id="commentText" placeholder="댓글을 남겨주세요" rows="3" required></textarea>
+                    <button id="submitComment" class="btn btn-primary">댓글 작성</button>
+                </div>
+
+                <div class="comments-list" id="commentsList">
+                    <!-- 댓글들이 동적으로 로드됩니다 -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">언제든지 연락주세요!</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>이름</h3>
+                    <p>flipTURN</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>전화</h3>
+                    <p>010-3889-2259</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>이메일</h3>
+                    <p><a href="mailto:danny229@naver.com">danny229@naver.com</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p><a href="https://www.instagram.com/younakimkim" target="_blank" rel="noopener">@younakimkim</a></p>
+                </div>
+            </div>
+
+            <div class="contact-message">
+                <p>함께 멋진 프로젝트를 만들어가요! 💌</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 flipTURN All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#intro">맨 위로 ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    
+    <!-- JavaScript -->
+    <script src="js/firebase-config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

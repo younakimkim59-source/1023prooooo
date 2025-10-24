@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // 댓글 컬렉션 규칙
+    match /comments/{comment} {
+      // 모든 사용자가 댓글을 읽을 수 있음
+      allow read: if true;
+      
+      // 댓글 작성 규칙
+      allow create: if request.resource.data.keys().hasAll(['name', 'text', 'timestamp'])
+                    && request.resource.data.name is string
+                    && request.resource.data.text is string
+                    && request.resource.data.name.size() > 0
+                    && request.resource.data.name.size() <= 50
+                    && request.resource.data.text.size() > 0
+                    && request.resource.data.text.size() <= 500
+                    && request.resource.data.timestamp == request.time;
+      
+      // 댓글 수정 및 삭제는 불가능 (필요시 수정)
+      allow update, delete: if false;
+    }
+    
+    // 블로그 포스트 컬렉션 규칙 (관리자만 작성 가능하도록 설정)
+    match /blog/{post} {
+      // 모든 사용자가 블로그 포스트를 읽을 수 있음
+      allow read: if true;
+      
+      // 블로그 포스트 작성, 수정, 삭제는 인증된 사용자만 가능
+      // (Firebase Authentication 설정 후 사용)
+      allow write: if false; // 나중에 request.auth != null로 변경
+    }
+  }
+}
+

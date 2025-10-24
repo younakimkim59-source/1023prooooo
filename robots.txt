@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://your-project-id.web.app/sitemap.xml
+
+# Disallow private/temp files
+Disallow: /assets/temp/
+Disallow: /*.json$
+Disallow: /firebase.json
+Disallow: /.firebaserc
+
+# Allow all assets
+Allow: /assets/
+Allow: /css/
+Allow: /js/
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
